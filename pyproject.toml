@@ -35,7 +35,6 @@ dependencies = [
   "colorama<0.5,>=0.4",
   "questionary<3,>=1",
   "jinja2<4,>=2",
-  "setuptools",
 ]
 dynamic = ["version"]
 keywords = ["matrix", "bot", "plugin", "asyncio"]
