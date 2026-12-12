@@ -6,7 +6,12 @@ repos:
         exclude_types: [markdown]
       - id: end-of-file-fixer
       - id: check-yaml
+      - id: check-toml
       - id: check-added-large-files
+  - repo: https://github.com/ComPWA/taplo-pre-commit
+    rev: v0.9.3
+    hooks:
+      - id: taplo-format
   - repo: https://github.com/psf/black
     rev: 26.10.1
     hooks:
