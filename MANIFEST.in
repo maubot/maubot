@@ -1,1 +1,6 @@
+graft examples
+graft maubot/management/frontend
 include CHANGELOG.md
+include Dockerfile
+include maubot/standalone/Dockerfile
+recursive-include docker *.sh
