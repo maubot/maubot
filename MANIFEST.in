@@ -1,5 +1,1 @@
-include README.md
 include CHANGELOG.md
-include LICENSE
-include requirements.txt
-include optional-requirements.txt
