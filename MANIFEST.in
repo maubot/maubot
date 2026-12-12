@@ -1,5 +1,6 @@
-include README.md
+graft examples
+graft maubot/management/frontend
 include CHANGELOG.md
-include LICENSE
-include requirements.txt
-include optional-requirements.txt
+include Dockerfile
+include maubot/standalone/Dockerfile
+recursive-include docker *.sh
