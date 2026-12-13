@@ -25,6 +25,7 @@ import _io  # for open
 import marshal  # for loads
 import sys  # for modules
 import time  # for mktime
+import zipimport
 
 __all__ = ["ZipImportError", "zipimporter"]
 
@@ -59,7 +60,7 @@ STRING_END_ARCHIVE = b"PK\x05\x06"
 MAX_COMMENT_LEN = (1 << 16) - 1
 
 
-class zipimporter:
+class zipimporter(zipimport.zipimporter):
     """zipimporter(archivepath) -> zipimporter object
 
     Create a new zipimporter instance. 'archivepath' must be a path to
